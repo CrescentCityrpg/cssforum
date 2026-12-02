@@ -1,16 +1,16 @@
-:root{
+::root{
 --fondb: #121111; /*correspond au fond du forum*/
---bodyline: #1c1c1c; /*correspond partie intérieur*/
+--bodyline: #262525; /*correspond partie intérieur*/
 --cadree: #212121;
 --titre2:#999797;
 --titre2pa:#999797;
 --annonces: #121111;
 --blocann: #262626;
---bqeelim: url('hhttps://2img.net/i.imgur.com/QdXW1Lh.png');
---catimg: url('https://2img.net/i.imgur.com/QdXW1Lh.png');
+--bqeelim: url('https://images2.imgbox.com/b6/ce/W7USiIN8_o.png');
+--catimg: url('https://images2.imgbox.com/8d/07/qSUqy2wH_o.png');
 --colortextgen: #999797!important;
---bordertxt: 1px solid #594128;
---bordertxt2: 2px solid #594128;
+--bordertxt: 1px solid #643d3e;
+--bordertxt2: 2px solid #643d3e;
 --borderforum: 1px #242424; solid;
 --ilogo :url('https://images2.imgbox.com/6f/2f/BaQPNEEU_o.png');
 --fonditem: #ffffff;
@@ -20,11 +20,11 @@
 --titrefow:  #bcbcbc;
 --titlefow1 :#8a8080;
 --titlefow2 :#685e72;
-    --it4: #802d2d;
---ital4: #802d2d;
---infimp: #852323;  
+--it4: #643d3e;
+--ital4: #502d25;
+--infimp: #6e605b;  
 /***switcheroo**/;
---slide: linear-gradient(#322e2d,#a38380,#322e2d);
+--slide: llinear-gradient(#322e2d,#a38380,#322e2d);
  --slider:#8a8080;
 --switchtxt: #c0aaac;
  --color-text: #6e4331;
@@ -32,11 +32,8 @@
   --gap-size: 16px;
   --ease: cubic-bezier(0.4, 0.0, 0.2, 1);
   --ease-bounce: cubic-bezier(0.43, 0.09, 0.38, 2.56);
-  --color-pill:#164d5a;
-  --color-button:#164d5a;
-    --color-accent:#164d5a;
---color-delete:#164d5a;
 }  
+
 /***********Switch personnage**********/
 .switcheroo {color: var(--color-text) background-color: var(--color-bg); font-size: 16px;}
 .switcheroo[position="static"] {position: relative;}
