@@ -23,12 +23,12 @@
 --it4: #643d3e;
 --ital4: #502d25;
 --infimp: #6e605b;  
-/***switcheroo**/;
---slide: llinear-gradient(#322e2d,#a38380,#322e2d);
+/***switcheroo**/
+--slide: linear-gradient(#322e2d,#a38380,#322e2d);
  --slider:#8a8080;
 --switchtxt: #c0aaac;
  --color-text: #6e4331;
-  --color-bg: #;
+  --color-bg: none;
   --gap-size: 16px;
   --ease: cubic-bezier(0.4, 0.0, 0.2, 1);
   --ease-bounce: cubic-bezier(0.43, 0.09, 0.38, 2.56);
