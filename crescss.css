@@ -98,7 +98,7 @@ span.user {font-weight: bold; font-family: arial;}
 /******************** ajout PA****************/
 .txtpa {font-weight: 700; font-style: italic;
 font-size:10px; letter-spacing: 3px;
-text-transform: uppercase; background: #164d5a; box-shadow: 0 0 1px #164d5a, 0 0 10px #164d5a inset; padding-left:5px; color: #8a8080;}
+text-transform: uppercase; background: #643d3e; padding-left:5px; color: #8a8080;}
 
 
 .imagepa{width : 40px; height : 299px; object-fit: cover; padding-right:5px }
@@ -231,7 +231,7 @@ border-radius: 0px;}
 margin: 0 7px 0 0}
 
 
-.suj_stat1 {background-color: #164d5a;
+.suj_stat1 {background-color: #643d3e;
 border-radius: 0px;
 display: flex;
 height: 25px;
@@ -240,10 +240,10 @@ align-items: center;
 font-size: 10px;
 font-weight: 700;
 color: #a4a4a4;
-box-shadow: 0 0 1px #164d5a,0 0 10px #164d5a inset;}
+box-shadow: 0 0 1px #643d3e,0 0 10px #643d3e inset;}
 
 
-.suj_stat {background-color: #852323;
+.suj_stat {background-color: #736B6A;
 border-radius: 0px;
 display: flex;
 height: 25px;
@@ -252,7 +252,7 @@ align-items: center;
 font-size: 10px;
 font-weight: 700;
 color: #a4a4a4;
-box-shadow: 0 0 1px #852323,0 0 10px #852323 inset;
+box-shadow: 0 0 1px #736B6A,0 0 10px #736B6A inset;
 }
 .suj_stat1:nth-child(1) {
 margin:0 0 4px;
@@ -295,11 +295,11 @@ text-align: right;
 
 
 .suj_pagination a { font-size: 11px;
-background:#164d5a;
+background:#643d3e;
 padding: 0 9px;
 border-radius: 4px;
 margin: 0 3px 0 0;
-box-shadow: 0 0 1px #164d5a, 0 0 10px #164d5a inset;}
+box-shadow: 0 0 1px #643d3e, 0 0 10px #643d3e inset;}
 
 
 .suj_pagination br, .suj_pagination img {display:none!important;}
@@ -312,7 +312,7 @@ font-size: 12px;}
 .af_suj6 { height: 58px;
 width: 35px;
 border: 2px solid #594128;
-border-image: linear-gradient(135deg, #164d5a, #852323) 1;
+border-image: linear-gradient(135deg, #643d3e, #736B6A) 1;
 border-radius: 0px;
 margin: auto 7px;}
 .af_suj6 img {width: 35px;
