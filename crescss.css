@@ -41,7 +41,7 @@
 .switcheroo[position="bottom"] {position: fixed; bottom: -50px; left: 0; z-index: 100;}
 .switcheroo[direction="horizontal"] { width: %;}
 .switcheroo[direction="vertical"] { height: 100%;}
-.switcheroo__squircles {display: flex; margin: 0; padding: 0; list-style: none; padding: var(--gap-size); gap: var(--gap-size);}
+.switcheroo__squircles {display: flex; margin: 0; padding: 0; list-style: none; padding: 16px; gap: 16px);}
 .switcheroo[direction="horizontal"] .switcheroo__squircles {flex-direction: row;}
 .switcheroo[direction="vertical"] .switcheroo__squircles {flex-direction: column;}
 .switcheroo[theme="discord"] .switcheroo__squircle { position: relative; display: flex; align-items: center; justify-content: center; background-color: var(--color-squircle);}
